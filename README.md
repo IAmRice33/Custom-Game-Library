@@ -95,6 +95,9 @@ create a game library that can help me track these games and remind me of games 
 **Miscellaneous**
 - [ ] Add links to game (web page)
 
+## Version 1.2.0 Demo
+[![Demo](https://github.com/user-attachments/assets/60717654-f5b7-4e0c-a468-e2de579a3a1d)](https://drive.google.com/file/d/1lgpR2LmuZJ1CwcR5wHrCeb0OseSyjte5/view?usp=sharing)
+
 ## Author
 
 Kyle Yang, [GitHub Profile](https://github.com/IAmRice33).
